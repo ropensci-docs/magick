@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "cf958cb738385300a29786bda6ee59246f4cacdd",
+    "author": "Jeroen Ooms <jeroenooms@gmail.com>",
+    "time": "2026-11-20T17:19:40Z",
+    "files": 3,
+    "merge": false,
+    "message": "Trigger build\n"
+  },
+  "repo": "https://github.com/ropensci/magick",
+  "pkg": "magick",
+  "time": "2026-12-20T11:52:26Z"
+}
